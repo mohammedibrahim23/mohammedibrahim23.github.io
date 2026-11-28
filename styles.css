@@ -332,6 +332,26 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 .edu-text span { color: var(--muted); font-size: .93rem; }
 .edu-text em { font-style: normal; color: var(--accent-2); font-size: .84rem; margin-top: 2px; }
 
+/* ===== Achievements ===== */
+.sub-title {
+  font-size: 1.15rem; font-weight: 600; color: var(--muted);
+  margin: 40px 0 18px; letter-spacing: .01em;
+}
+.sub-title:first-of-type { margin-top: 0; }
+.cert-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+.cert { display: flex; align-items: center; gap: 14px; padding: 18px 20px; }
+.cert-badge {
+  flex: none; display: grid; place-items: center;
+  min-width: 52px; height: 52px; padding: 0 8px; border-radius: 14px;
+  font: 700 .82rem var(--font-head); letter-spacing: .03em; color: #04121a;
+  background: var(--grad);
+}
+.cert strong { display: block; font-family: var(--font-head); font-weight: 600; line-height: 1.3; }
+.cert small { color: var(--accent-2); font-size: .85rem; }
+.pub-text { color: var(--muted); font-size: .96rem; margin: 0; }
+.pub-text strong { color: var(--text); }
+.award h3, .pub h3 { font-size: 1.08rem; }
+
 /* ===== Contact ===== */
 .contact-grid { display: grid; grid-template-columns: 1fr 1.3fr; gap: 20px; }
 .contact-links { display: grid; gap: 14px; }
@@ -380,7 +400,7 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
     max-height: 0; overflow: hidden; transition: max-height .3s ease;
   }
   .nav-links.open { max-height: 360px; padding-top: 6px; }
-  .grid-2, .skill-groups, .contact-grid { grid-template-columns: 1fr; }
+  .grid-2, .skill-groups, .contact-grid, .cert-grid { grid-template-columns: 1fr; }
   .stats { grid-template-columns: 1fr; }
 }
 @media (max-width: 520px) {
